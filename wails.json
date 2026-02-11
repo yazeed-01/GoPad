@@ -1,0 +1,17 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "GoPad",
+  "outputfilename": "GoPad",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "GoPad",
+    "email": ""
+  },
+  "preBuildHooks": {
+    "windows/*": "sh -c 'test -f appicon.png && mkdir -p build && cp appicon.png build/appicon.png || true'",
+    "linux/*": "sh -c 'test -f appicon.png && mkdir -p build && cp appicon.png build/appicon.png || true'"
+  }
+}

@@ -1,0 +1,31 @@
+# Binaries
+GoPad
+GoPad.exe
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build output
+frontend/dist/
+build/
+
+# Dependencies
+frontend/node_modules/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local config (optional; remove if you want to track example config)
+# .config/
+
+# Wails
+.wails/
